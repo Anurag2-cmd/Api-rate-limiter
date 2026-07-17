@@ -1,0 +1,16 @@
+{
+  "name": "api-rate-limiter-simulator",
+  "version": "1.0.0",
+  "description": "API Rate Limiter Simulator with multiple throttling algorithms and request analytics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "redis": "^4.6.12",
+    "uuid": "^9.0.0"
+  }
+}
